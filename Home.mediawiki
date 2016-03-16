@@ -2,6 +2,8 @@
 
 Welcome to the tucklist wiki!
 
+[[Notes|Initial notes on software concept]]
+
 [[SRS|Software Requirements Specification]]
 
 [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting help]
