@@ -10,7 +10,7 @@ TuckEverListing is a snippet storage and retrieval website. Users can 'tuck' any
 
 The main use is to store complete commands used in terminal apps like bash. Since there are so many different commands, the user can search their collection of 'tucked' commands, view what matches, and jog their memory about the exact syntax they need to use. In addition to the complete command, the user can tag the command with the language, framework, or command suite to which it belongs. The user can add notes and keyword, which also get searched. Finally, they can edit the complete command to indicate which words are variables the user provided.
 
-## TuckList
+### TuckList
 
 This is the command-line interface to allow users to easily add commands to the website. They don't need to copy and paste things during their productive terminal sessions. Just issue the command <code>tuck</code> and the last command they issued will be sent off to the website.
 
