@@ -2,6 +2,58 @@
 
 Welcome to the tucklist wiki!
 
+## TuckList is the Command Line Interface for the TuckEverListing web app 
+
+### TuckEverListing 
+
+TuckEverListing is a snippet storage and retrieval website. Users can 'tuck' any text to their personal collection, and these text notes will be stored permanently.
+
+The main use is to store complete commands used in terminal apps like bash. Since there are so many different commands, the user can search their collection of 'tucked' commands, view what matches, and jog their memory about the exact syntax they need to use. In addition to the complete command, the user can tag the command with the language, framework, or command suite to which it belongs. The user can add notes and keyword, which also get searched. Finally, they can edit the complete command to indicate which words are variables the user provided.
+
+## TuckList
+
+This is the command-line interface to allow users to easily add commands to the website. They don't need to copy and paste things during their productive terminal sessions. Just issue the command <code>tuck</code> and the last command they issued will be sent off to the website.
+
+There are, of course, options to add notes to the snippet, as well as ways to look in the bash history buffer for a command that may not have been the most recent one and snip that command instead. 
+
+We hope to include some introspection, as well:
+* include the name of the current git repo
+* include the current full or sub path
+* include the current virtualenv environment
+
+After a command is snipped and stored, the backend will do some sorting:
+* all entries that start with the same text will be gathered into a group
+** command suites like <code>git</code> or <code>manage.py</code> will have a tree or outline view
+* commands used on the same git repo will be gathered and viewable in a similar group
+* Other heuristics may be included
+
+{|
+! style="text-align:left;"| command
+! language
+! framework
+! suite
+! notes
+|-
+|<code>git commit -m "<message>"</code>
+|
+|
+|git
+|push changes from your 'staging area' to your local repo
+|-
+|<code>sudo apt-get install tmux</code>
+|bash
+|
+|apt-get
+|install the tmux package for all users on the system. tmux is like screen, but easier to google
+|-
+|<code>ssh user@127.0.0.1</code>
+|bash
+|
+|ssh
+|log into another machine at that IP address as a particular user. Must have a shell account.
+|}
+
+
 [[Notes|Initial notes on software concept]]
 
 [[SRS|Software Requirements Specification]]
