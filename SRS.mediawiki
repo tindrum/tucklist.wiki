@@ -35,7 +35,6 @@ discussions between the customer and workgroup,
 the best effort will be made to implement the desired capability. The deadline for 
 feature additions is April 9, 2016. This is the deadline to modify this SRS with 
 the new feature, so discussions will need to have taken place before that date.
- 
 
 === Product Scope ===
 
