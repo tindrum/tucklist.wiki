@@ -60,13 +60,28 @@ sub-commands available for the <code>git</code> command suite or the myriad
 code-generation and management options for django's <code>manage.py</code> script. 
 
 By associating a note
-with a tucked command, searching for and finding the particular syntax 
-of a command becomes even easier. In addition to user-created notes,
+with a ''tucked'' command, searching for and finding the particular syntax 
+for that command becomes even easier. In addition to user-created notes,
 '''tuck''' can optionally store and index the current git repo name or path, 
 which gives users additional ways to locate exactly the command they're 
 trying to recall.
 
+While the web page is an effective way to visually browse related commands
+and add annotations to them if needed, the simple power of 
+'''Tuck EverListing''' is through the cli. While still in the terminal,
+'''tuck''' can query the data storehouse, passing in user-supplied keywords.  
+Using the same infrastructure as the world wide web, the command-line interface 
+asks the server for matches, and then displays the top items in the user's 
+terminal. Selecting a match and providing words for wildcards can even
+execute the command that's been found.
 
+The web interface has some nifty features, too. Users can form workgroups, and
+share snippets among members. Extreme programming can share an extreme 
+base of experience as all members of the workgroup build and learn from 
+the work of others. At the far boundary of workgroups is the community of
+coders at large. Users can choose to share some snippets to on the site's 
+public knowledge base. The first time you use <code>tmux</code>, 
+you can draw on the experience of those who've mastered it.
 
 
 
