@@ -140,11 +140,52 @@ The functions of the client CLI are:
 
 === Operating Environment ===
 
+Tuck EverListing is, ultimately, a web app, but in some ways it is not 
+a traditional one. The data will be stored in an Elasticsearch datastore,
+http and websocket requests will be handled by a web server 
+and web app written using the Django framework.
+
+Most user data is expected to be created from a 
+command-line app (a bash function and python script) that communicates
+to the website over http(s). Display of user data will be
+either through the web app or in the terminal itself.
+
+Unix-like operating systems will be the first to get the 
+command-line tool that makes Tuck EverListing most useful.
+Ubuntu Linux and Mac OS X will be the first two operating systems
+to have an installable CLI command suite. Fedora and other Linux 
+distributions may work as well. While Cygwin may be tried later in 
+development, no immediate plans for a Windows Command Prompt or
+PowerShell version are planned.
+
 === Similar System Information ===
+
+There are other apps to help find commands and syntax. 
+
+Unix man-pages are one. 
+
+Often, they do not include examples of how a command is used, 
+or only a few. Also, they contain a lot of text, whereas, often,
+a user knows which variation they want, because they've used it before.
+They simply need 
+
+Dash for Mac OS X.
+
+This is a stand-alone app that can load docsets on many languages and frameworks.
+It is searchable, and can store user code snippets. However, after having owned
+this app for about a year, I don't know how to create a snippet or find it after
+I've created it. Also, while some of the docsets are usable, others are 
+simply gathered together from other sources and do not display consistently
+with the main, built-in docsets. 
 
 === User Characteristics ===
 
+Tuck EverListing is for users who spend time in the terminal, but may not
+have eidetic memories.
+
 === Design and Implementation Constraints ===
+
+This app works best when used in concert with a terminal. 
 
 === Assumptions and Dependencies ===
 
