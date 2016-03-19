@@ -182,9 +182,6 @@ with the main, built-in docsets.
 
 Tuck EverListing is for users who spend time in the terminal. 
 Some familiarity with bash and how to issue commands on the command line is required. 
-In particular, users
-will need to be able to modify their PATH variable and have or be able
-to install certain pythonn packages.
 
 === Design and Implementation Constraints ===
 
@@ -207,6 +204,10 @@ the source code will be available on github.
 Communication with the backing store will require access to the internet.
 
 === Assumptions and Dependencies ===
+
+A Unix-like operating system is assumed for end users.
+Users will need to be able to modify their PATH variable 
+and have or be able to install required python versions and packages.
 
 == Functional Requirements ==
 
