@@ -1,3 +1,75 @@
-=== Put the stuff here ===
+== Introduction
 
-Need to copy main headings from existing SRS. I think I started one already on a different git project.
+=== Purpose
+
+=== Intended Audience
+
+=== Product Scope
+
+=== References
+
+== Overall Description
+
+=== User Objectives
+
+=== Product Functions
+
+=== Operating Environment
+
+=== Similar System Information
+
+=== User Characteristics
+
+=== Design and Implementation Constraints
+
+=== Assumptions and Dependencies
+
+== Functional Requirements
+
+=== System Requirements 
+
+==== The system SHALL accept and store input from a Command Line Input (CLI)
+
+=== Use Cases
+
+==== Use Case Diagrams
+
+==== Use Case Summary List
+
+==== Actors Specification
+
+==== Use Case Specification
+
+
+== External Interface Requirements 
+
+=== User Interfaces
+
+=== Hardware Interfaces
+
+=== Software Interfaces
+
+== Nonfunctional Requirements
+
+=== Performance Requirements
+
+=== Software Quality Attributes
+
+==== Compatibility
+
+==== Maintainability
+
+== Diagrams
+
+=== Activity Diagram
+
+== Operational Scenario
+
+=== Successful Scenario
+
+=== User Manual
+
+== Appendix A: Glossary
+
+
+
