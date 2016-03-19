@@ -63,13 +63,13 @@
 
 === Activity Diagram ===
 
-== Operational Scenario
+== Operational Scenario ==
 
-=== Successful Scenario
+=== Successful Scenario ===
 
-=== User Manual
+=== User Manual ===
 
-== Appendix A: Glossary
+== Appendix A: Glossary ==
 
 
 
