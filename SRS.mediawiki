@@ -24,7 +24,7 @@ industry norm, features and capabilities that WILL be in the system are
 statements of desired goals, but not an absolute promise to deliver such
 capabilities.
 
-== Additions and Modifications ==
+==== Additions and Modifications ====
 
 As such, the intended audience should read this SRS carefully. If clarification
 is needed, our workgroup will ammend the SRS to be more clear. If additional 
