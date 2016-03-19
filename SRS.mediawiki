@@ -44,21 +44,27 @@ system tailored for
 programmers or DevOps, who spend a lot of time 
 in the terminal issuing commands. When learning a new web framework,
 software stack, or command suite, remembering all the exact commands
-can be daunting, and will slow a code warrior down as they learn new 
-new things. A quick command to '''tuck''' a command-line invocation away, 
-and then the user can search for it minutes or months later, either in 
+can be daunting, and will slow a code warrior down. 
+After a quick <code>tuck</code> on the command line, 
+the user can search for the snippet minutes or months later, either in 
 their terminal or after logging in to the website. 
 
 With both web-based and command line interfaces, '''tuck''' lets coders be
-terse on the command line to build up a collection of text snippets,
-but lets them peruse, edit, and sift through snippets interactively 
+terse on the command line. They can build up a collection of text snippets
+easily in their terminal,
+and then peruse, edit, and sift through snippets interactively 
 using the web.
 
 In the web interface, users can view groups of commands, like all the various
-sub-commands available for the `git` command suite or the myriad 
-code-generation and management options for django's `manage.py` script. By associating a note
+sub-commands available for the <code>git</code> command suite or the myriad 
+code-generation and management options for django's <code>manage.py</code> script. 
+
+By associating a note
 with a tucked command, searching for and finding the particular syntax 
-of a command becomes even easier.
+of a command becomes even easier. In addition to user-created notes,
+'''tuck''' can optionally store and index the current git repo name or path, 
+which gives users additional ways to locate exactly the command they're 
+trying to recall.
 
 
 
