@@ -2,7 +2,38 @@
 
 === Purpose ===
 
+This Software Requirements Specification (SRS) describes the requirements 
+of our software application, 
+'''Tuck EverListing'''. Herein, the needs and desires of the customer
+are stated explicitely, and this document establishes the agreed-upon 
+requirements of the software application.
+
 === Intended Audience ===
+
+The intended audience for this document is Dr. Lidia Morrison, 
+the members of the workgroup, (Daniel Henderson et. al.), and the customer.
+This document will help the intended audience understand the purpose and scope
+of the '''Tuck EverListing''' software application and key components.
+Most importantly,  specific capabilities of the '''Tuck EverListing''' system 
+are stated, and interactions a user will have with the system, and the responses 
+the user will receive, are defined and described.
+
+This SRS is our contract with the intended audience. Features and capabilities
+that we say SHALL be implemented are '''requirements'''. As is the 
+industry norm, features and capabilities that WILL be in the system are 
+statements of desired goals, but not an absolute promise to deliver such
+capabilities.
+
+== Additions and Modifications ==
+
+As such, the intended audience should read this SRS carefully. If clarification
+is needed, our workgroup will ammend the SRS to be more clear. If additional 
+functionality is desired, the customer can bring these concerns to the workgroup.
+After describing the feature and discussions between the customer and workgroup, 
+the best effort will be made to implement the desired capability. The deadline for 
+feature additions is April 9, 2016. This is the deadline to modify this SRS with 
+the new feature, so discussions will need to have taken place before that date.
+ 
 
 === Product Scope ===
 
