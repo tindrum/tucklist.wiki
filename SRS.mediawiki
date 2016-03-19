@@ -30,7 +30,7 @@
 
 ==== The system SHALL accept and store input from a Command Line Input (CLI) ====
 
-=== Use Cases ==
+=== Use Cases ===
 
 ==== Use Case Diagrams ====
 
@@ -45,23 +45,23 @@
 
 === User Interfaces ===
 
-=== Hardware Interfaces
+=== Hardware Interfaces ===
 
-=== Software Interfaces
+=== Software Interfaces ===
 
-== Nonfunctional Requirements
+== Nonfunctional Requirements ==
 
-=== Performance Requirements
+=== Performance Requirements ===
 
-=== Software Quality Attributes
+=== Software Quality Attributes ===
 
-==== Compatibility
+==== Compatibility ====
 
-==== Maintainability
+==== Maintainability ====
 
-== Diagrams
+== Diagrams ==
 
-=== Activity Diagram
+=== Activity Diagram ===
 
 == Operational Scenario
 
