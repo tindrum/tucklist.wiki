@@ -48,8 +48,11 @@ After a quick <code>tuck</code> on the command line,
 the user can search for the snippet minutes or months later, either in 
 their terminal or after logging in to the website. 
 
-With both web-based and command line interfaces, '''tuck''' lets coders be
-terse on the command line. They can build up a collection of text snippets
+== Overall Description ==
+
+With both web-based and command line interfaces, '''Tuck EverListing''' lets coders be
+terse on the command line with the <code>tuck</code> command. 
+They can build up a collection of text snippets
 easily in their terminal,
 and then peruse, edit, and sift through snippets interactively 
 using the web.
@@ -83,16 +86,57 @@ public knowledge base. The first time you use <code>tmux</code>,
 you can draw on the experience of those who've mastered it.
 
 
-
-
-
-=== References ===
-
-== Overall Description ==
-
 === User Objectives ===
 
+Tuck EverListing is a cloud-based app that lets users snip command-line
+commands, 
+add notes and metadata, and search and retrieve commmands by keywords.
+Using Tuck EverListing relieves coders from the need to memorize
+all of the command syntax that they use occasionally. Instead, they can
+tuck a command away, with notes about it if they wish. Later, when they
+need to use that same command, they only need to remember the gist of it, 
+not the exact syntax. Tuck EverListing will use search technology to
+retrieve relevant results, and the coder can work on the big picture, 
+rather than the nitty-gritty.
+
 === Product Functions ===
+
+The main method of adding to the searchable datastore of 
+terminal commands is through the terminal. The terminal is already
+open, and the user is interacting with it. Therefore, it is the 
+perfect location to post new data to the datastore. 
+
+The datastore is located on a remote server, and accepts 
+new data, stores and indexes it, and makes it available
+for later retrieval by the user. 
+
+The datastore is also accessable through a web browser. The web 
+interface provides a graphical and mouse-clickable way to 
+look at groupings of commands and offers ways for users to 
+add additional metadata, such as text notes, to a command to 
+improve the relevance of search results.
+
+The system is comprised of several components:
+* backing storage
+* web app
+* client command-line interface (CLI) app
+
+The functions of the backing store are:
+* Accept and store new snippets users
+* parse, index, or otherwise inspect snippets to make searching possible and relevant 
+* Return relevant search results to users
+
+The functions of the web app are:
+* provide for user account creation
+* provide gateway between backing store and users using http protocol 
+* provide GUI views of user data
+* provide for workgroup creation and management
+* allow users to select specific data to share with public
+
+The functions of the client CLI are:
+* transmit user-selected commands and metadata to system
+* provide method to query backing store 
+* display results of query
 
 === Operating Environment ===
 
