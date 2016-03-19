@@ -180,12 +180,31 @@ with the main, built-in docsets.
 
 === User Characteristics ===
 
-Tuck EverListing is for users who spend time in the terminal, but may not
-have eidetic memories.
+Tuck EverListing is for users who spend time in the terminal. 
+Some familiarity with bash and how to issue commands on the command line is required. 
+In particular, users
+will need to be able to modify their PATH variable and have or be able
+to install certain pythonn packages.
 
 === Design and Implementation Constraints ===
 
 This app works best when used in concert with a terminal. 
+Given the wide variations in terminal apps, not only between Unix-like
+operating systems and Windows but also among Unix, Linux, and Mac OS X,
+a GUI installer is not practical for the first release. Therefore, users 
+will need to install and configure the terminal-based script components.
+
+The scripts will be tested on Mac OS X, Ubuntu Linux 14.04, and other Linux
+distrubutions as time permits. A matrix in the documentation will list
+Operating system and the installed python version required/tested.
+
+It will not be implemented or tested for any of Windows' included
+command-line interfaces (Command Prompt and Power Shell), nor with
+the user-installable Cygwin app. Windows users may attempt installing
+under Cygwin or porting to native Windows command-line tools, since 
+the source code will be available on github.
+
+Communication with the backing store will require access to the internet.
 
 === Assumptions and Dependencies ===
 
