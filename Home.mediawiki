@@ -4,7 +4,7 @@ Welcome to the tucklist wiki!
 
 ## TuckList is the Command Line Interface for the TuckEverListing web app 
 
-[command_options_and_syntax]
+[command options and syntax]
 
 
 ### TuckEverListing 
