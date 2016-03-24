@@ -213,7 +213,11 @@ and have or be able to install required python versions and packages.
 
 === System Requirements ===
 
-The system will run on Docker containers, which are light-weight, easy-to-deploy Linux virtual machines. 
+==== Server Systems ====
+
+The server systems will run on Docker containers, which are light-weight, easy-to-deploy Linux virtual machines. 
+
+===== Django =====
 
 One container will have the Django web app:
 * user creation and user login
@@ -226,9 +230,54 @@ In addition to these browser-based activities, the Django app will respond to ht
 * new snippets accepted from CLI client through django-handled urls
 * lists of snippets, requested from CLI app, routed through django url, and results returned to CLI app as simple http response
 
+===== ElasticSearch =====
 Another Docker container will have the ElasticSearch datastore:
 * store each snippet and whatever additional data (notes, directory paths, git repos, &c) in datastore
 * search for relevant matches from user requests in datastore
+ 
+==== Client Systems ====
+
+===== Web Browser =====
+
+Any modern browser should work for the client end of the system to display the web-based graphical user interface elements. 
+
+===== Command-Line Client =====
+
+There will also be several scripts that the user will need to provide the command-line interface to the app.
+
+The main functionality will be provided by a pair of scripts that the user will need to install:
+* bash script to gather command history and act as a wrapper for the python script
+* python script to parse command-line arguments and send/receive data to web server
+* installer script
+* uninstaller script
+
+The reason a bash script is needed as a wrapper is that some of the user's envitornment variables are not accessable 
+from higher-level environments like python scripts. 
+
+In particular, a user's bash history is not available 
+within a python script. There are several reasons for this. Primarily, the bash history since starting of the 
+terminal app is kept in memory, and only written to a permanent file when the terminal app has been quit.
+
+This prevents a python script from having access to recent commands the user has issued on the CLI. The work-around
+for this is to use a short bash script as a wrapper, and have the bash script retrieve the command history and
+save it to a variable. This variable, then, can be accessed from within the python script.
+
+The bash script, in addition to gathering the command history, will receive all the command-line switches. 
+Rather than parsing these switches at all, however, all command line arguments will be passed on to the 
+python script for parsing.
+
+A python script has much more robust command-line switch parsing, so the choice to do this within python will  
+provide for more command-line options in a simpler, almost 'object-oriented' syntax. 
+The python script can also call http functions and 'pretty-print' results using more programmer-friendl code
+than is available in bash scripts. Debugging, testing, and future expansion of the system are all
+easier by using python as the main workhorse language for the command-line client.
+
+Two final scripts will be provided. An installer script will assist the user by placing script files where they belong
+and modifying the user's PATH variable to be able to execute them. This script will be clearly written, 
+so that knowledgeable users can perform these two tasks themselves, should they not want to use the default 
+locations and settings. An uninstaller script will remove the two scripts, if they are in the default location, and 
+attempt to remove the particular path from the PATH variable. This last step, however, may be ill-advised, given
+the complicated and sometimes interlinked nature of bash startup scripts and PATH variables.
 
 ==== The system SHALL accept and store input from a Command Line Input (CLI) ====
 
