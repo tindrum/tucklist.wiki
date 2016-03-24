@@ -167,7 +167,7 @@ Unix man-pages are one.
 Often, they do not include examples of how a command is used, 
 or only a few. Also, they contain a lot of text, whereas, often,
 a user knows which variation they want, because they've used it before.
-They simply need 
+They simply need a reminder of what it is.
 
 Dash for Mac OS X.
 
@@ -212,6 +212,23 @@ and have or be able to install required python versions and packages.
 == Functional Requirements ==
 
 === System Requirements ===
+
+The system will run on Docker containers, which are light-weight, easy-to-deploy Linux virtual machines. 
+
+One container will have the Django web app:
+* user creation and user login
+* provides web views of user's snippets
+* allows GUI editing and deletion of snippets
+* presents tree or outline views of command suites
+* provides near-real-time interactive view of newly-created snippet
+
+In addition to these browser-based activities, the Django app will respond to http requests from the command-line application:
+* new snippets accepted from CLI client through django-handled urls
+* lists of snippets, requested from CLI app, routed through django url, and results returned to CLI app as simple http response
+
+Another Docker container will have the ElasticSearch datastore:
+* store each snippet and whatever additional data (notes, directory paths, git repos, &c) in datastore
+* search for relevant matches from user requests in datastore
 
 ==== The system SHALL accept and store input from a Command Line Input (CLI) ====
 
