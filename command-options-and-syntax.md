@@ -4,6 +4,8 @@
 
 `tuck`  tuck last command to your **everlisting**
 
+The `-h` switch must always be first if used. If the `-f` switch (or another find/search switch) is not used, `-h 1` is implied.
+
 `tuck -h` show last _n_ commands, lets user pick which ones to tuck (_n_ is defined in their .tuck file, default 10)
 
 `tuck -h <number>` show last <number> of commands, lets users pick (like -h alone)
