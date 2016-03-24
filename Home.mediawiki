@@ -4,6 +4,9 @@ Welcome to the tucklist wiki!
 
 ## TuckList is the Command Line Interface for the TuckEverListing web app 
 
+[command_options_and_syntax]
+
+
 ### TuckEverListing 
 
 TuckEverListing is a snippet storage and retrieval website. Users can 'tuck' any text to their personal collection, and these text notes will be stored permanently.
@@ -52,7 +55,6 @@ After a command is snipped and stored, the backend will do some sorting:
 |ssh
 |log into another machine at that IP address as a particular user. Must have a shell account.
 |}
-
 
 [[Notes|Initial notes on software concept]]
 
