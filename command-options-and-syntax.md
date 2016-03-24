@@ -4,7 +4,7 @@
 
 `tuck`  tuck last command to your **everlisting**
 
-The `-h` switch must always be first if used. If the `-f` switch (or another find/search switch) is not used, `-h 1` is implied.
+The `-h` switch must always be first if used. If the `-f` switch (or another find/search switch) is not used, `-h 1` is implied. This limitation may be removed in a future version of the bash "shim" script.
 
 `tuck -h` show last _n_ commands, lets user pick which ones to tuck (_n_ is defined in their .tuck file, default 10)
 
