@@ -231,10 +231,11 @@ In addition to these browser-based activities, the Django app will respond to ht
 * lists of snippets, requested from CLI app, routed through django url, and results returned to CLI app as simple http response
 
 ===== ElasticSearch =====
+
 Another Docker container will have the ElasticSearch datastore:
 * store each snippet and whatever additional data (notes, directory paths, git repos, &c) in datastore
 * search for relevant matches from user requests in datastore
- 
+
 ==== Client Systems ====
 
 ===== Web Browser =====
