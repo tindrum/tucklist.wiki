@@ -18,8 +18,6 @@ The `-h` switch must always be first if used. If the `-f` switch (or another fin
 
 `tuck -t "<phrase1>, <phrase2>, ... <phrasen>"` can be used if spaces are needed in tags, or if not the last param.
 
-`tuck -c` tuck what's on the computer's clipboard
-
 
 ### commands to search and display from everlist
 
@@ -27,4 +25,22 @@ The `-h` switch must always be first if used. If the `-f` switch (or another fin
 
 `tuck -f "<phrase1>, ... , <phrasen>` finds terms that have spaces
 
+### clipboard commands
+
+`tuck -c` tuck what's on the computer's clipboard
+
 `tuck -v` take last everlisting and put it on computer's clipboard
+
+### continuously-updating commands
+
+If you want to leave open a terminal window or tmux pane as an output for your searches
+
+`tuck -w` will open this, and keep a pipe open to the Tuck EverListing website. 
+
+Commands that would normally show results inline in your terminal will display results here instead.
+Usually, you'd open two windows or tmux panes, and start `tmux -w` in one of them, and continue your work 
+in the other.
+Moving to this terminal and using <ctrl>-c will quit the process. 
+
+
+
