@@ -18,9 +18,13 @@ The `-h` switch must always be first if used. If the `-f` switch (or another fin
 
 `tuck -t "<phrase1>, <phrase2>, ... <phrasen>"` can be used if spaces are needed in tags, or if not the last param.
 
+`tuck -c` tuck what's on the computer's clipboard
+
 
 ### commands to search and display from everlist
 
 `tuck -f <word1> <word2> ... <wordn>` finds these words and returns a few matches
 
 `tuck -f "<phrase1>, ... , <phrasen>` finds terms that have spaces
+
+`tuck -v` take last everlisting and put it on computer's clipboard
