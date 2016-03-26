@@ -14,6 +14,8 @@ The `-h` switch must always be first if used. If the `-f` switch (or another fin
 
 `tuck -r` includes git repo name of current directory
 
+basename `git rev-parse --show-toplevel`
+
 `tuck -t <word1> <word2> ... <wordn>` lets users add tags. must be last parameter if bare words are used.
 
 `tuck -t "<phrase1>, <phrase2>, ... <phrasen>"` can be used if spaces are needed in tags, or if not the last param.
@@ -41,6 +43,5 @@ Commands that would normally show results inline in your terminal will display r
 Usually, you'd open two windows or tmux panes, and start `tmux -w` in one of them, and continue your work 
 in the other.
 Moving to this terminal and using <ctrl>-c will quit the process. 
-
 
 
