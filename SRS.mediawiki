@@ -211,7 +211,17 @@ and have or be able to install required python versions and packages.
 
 == Functional Requirements ==
 
-# When the user issues the `tuck` command from the CLI, the system '''SHALL''' retrieve the last item from bash history and store it in the backing store.
+# Command-Line Interface (CLI) Requirements 
+
+## X.1 When the user issues the `tuck` command with no command-line options, the system '''SHALL''' retrieve the last item from bash history (not including the currently-issued command; technically the second-to-last line in the bash history) and store it in the backing store, and include backing store metadata that the command text is a "cli_command".
+
+## X.2 When the user issues the `tuck -h` command (with the `-h` option but no parameter), the system '''SHALL''' present a numbered list of the last ''n'' commands from the bash history (not including the current `tuck` command), with ''n'' being the integer value matching the key `TUCK_HISTORY_DEFAULT_NUMBER_RETRIEVED` in the file `~/.tuck`, wait for the user to input an integer, and, upon input, store the matching command from history in the backing store, and include backing store metadata that the command text is a "cli_command".
+
+## X.3 When the user issues the `tuck -h <number>` command (`-h` followed by an integer), the system '''SHALL''' retrieve the last ''n'' commands, ''n'' equalling the <number> provided by the user, present a list of the last ''n'' commands from the bash history (not including the current command), wait for input of an integer (as in X.2), and store the matching command to the backing store (as in X.2), and include backing store metadata that the command text is a "cli_command".
+
+## When the user issues the `tuck -n "<note text>"` command, the system '''SHALL''' retrieve the last command from the bash history (not including current command) (as in X.1), include metadata that the user-entered <note text> is "cli_note" data, the command from the bash history is "cli_command" data, and store this as one cohesive entry to the backing store.
+
+
 
 === System Requirements ===
 
@@ -324,6 +334,5 @@ the complicated and sometimes interlinked nature of bash startup scripts and PAT
 === User Manual ===
 
 == Appendix A: Glossary ==
-
 
 
