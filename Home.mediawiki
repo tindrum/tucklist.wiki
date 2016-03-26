@@ -1,5 +1,7 @@
 [[images/Tuck_cropped.png]]
 
+[[images/TuckEL_simple.png]]
+
 [[command options and syntax]]
 
 Welcome to the tucklist wiki!
