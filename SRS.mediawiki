@@ -211,6 +211,8 @@ and have or be able to install required python versions and packages.
 
 == Functional Requirements ==
 
+# When the user issues the `tuck` command from the CLI, the system '''SHALL''' retrieve the last item from bash history and store it in the backing store.
+
 === System Requirements ===
 
 ==== Server Systems ====
