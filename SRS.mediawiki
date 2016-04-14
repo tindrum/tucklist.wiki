@@ -1,6 +1,6 @@
 == Introduction ==
 
-=== Purpose ===
+=== Purpose ===n   
 
 This Software Requirements Specification (SRS) describes the requirements 
 of our software application, 
@@ -28,7 +28,7 @@ capabilities.
 ==== Additions and Modifications ====
 
 The customer and intended audience should read this SRS carefully. If clarification
-is needed, our workgroup will ammend the SRS to be more clear. If additional 
+is needed, our workgroup will ammend the SRS. If additional 
 functionality is desired, the customer can bring these concerns to the workgroup.
 After receiving a description of the feature from the customer and 
 discussions between the customer and workgroup, 
@@ -217,20 +217,18 @@ and have or be able to install required python versions and packages.
 
 # Command-Line Interface (CLI) Requirements 
 
-## X.1.1 When the user issues the `tuck` command with no command-line options, the system '''SHALL''' retrieve the last item from bash history (not including the currently-issued command; technically the second-to-last line in the bash history) and store it in the backing store, and include backing store metadata that the command text is a "cli_command".
+## X.1.1 When the user issues the `tuck` command with no command-line options, the system '''SHALL''' retrieve the last item from bash history and store it in the backing store as a "tuckiing".
 
-## X.1.2 When the user issues the `tuck -h` command (with the `-h` option but no parameter), the system '''SHALL''' present a numbered list of the last ''n'' commands from the bash history (not including the current `tuck` command), with ''n'' being the integer value matching the key `TUCK_HISTORY_DEFAULT_NUMBER_RETRIEVED` in the file `~/.tuck` (or the value 10 if not present), wait for the user to input an integer, and, upon input, store the matching command from history in the backing store, and include backing store metadata that the command text is a "cli_command".
+## X.1.2 When the user issues the `tuck -b <number>` command, the system '''SHALL''' retrieve the command with index <number> from bash history and save it to the backing store.
 
-## X.1.3 When the user issues the `tuck -h <number>` command (`-h` followed by an integer), the system '''SHALL''' retrieve the last ''n'' commands, ''n'' equalling the <number> provided by the user, present a list of the last ''n'' commands from the bash history (not including the current command), wait for input of an integer (as in X.1.2), and store the matching command to the backing store (as in X.1.2), and include backing store metadata that the command text is a "cli_command".
+ (`-b` followed by an integer)
 
-## X.2.1 When the user issues the `tuck -n "<note text>"` command, the system '''SHALL''' retrieve the last command from the bash history (not including current command) (as in X.1.1), include metadata that the user-entered <note text> is "cli_note" data, the command from the bash history is "cli_command" data, and store this as one cohesive entry to the backing store.
+## X.1.3 When the user issues the `tuck -n "<note text>"` command, the system '''SHALL''' include the text in <note text> as searchable metadata and saved in the tucking.
 
-## X.3.1 When the user issues the `tuck -d` command, the system '''SHALL''' retrieve the last command from the bash history (not including current command) (as in X.1.1), include metadata about this text as "cli_command" (as in X.1.1), retrieve the integer value for key `TUCK_PATH_DEFAULT_LEVELS` from the file `~/.tuck`, use this integer value (or the value 1 if key not present) for the number of levels of the user's current path to include as text, include this metadata as "cli_path", and store this as one cohesive entry to the backing store.
+    The command used is the last command if `-b` is absent (X.1.1) 
+    or the command specified with the `-b` flag (X.1.2)
 
-## X.3.1 When the user issues the `tuck -d <number>` command, the system '''SHALL''' use the value of <number> instead of that found by key `TUCK_PATH_DEFAULT_LEVELS` in the user's `~/.tuck` config file as the number of levels of the path to include, the proceed as in X.3.1. If the integer value is "0", the entire path will be included. 
-
-## X.4.1 When the user issues the `tuck -r` command, the system '''SHALL''' retrieve the last command from the bash history (not including current command) (as in X.1.1), include metadata about this text as "cli_command" (as in X.1.1), retrieve the name of the current directory's git repo (if present), include this metadata as "cli_repo", and store this as one cohesive entry to the backing store.
-
+## X.1.4 When the user tucks a command, the first word of the command is included as searchable metadata and is saved 
 ==== Commands to Retrieve info ====
 
 ## X.5.1 `tuck -f <word_1> ... <word_N>`  ('''SHALL''' search backing store for matches including the words in <word_N>, no spaces allowed, present as list in terminal and web page. returns command prompt to user.)
